@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE users ADD COLUMN currency ENUM('USD', 'EUR', 'GBP', 'DKK') NOT NULL DEFAULT 'USD';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3MktFzdZ7mCRAQ1.119b70736bc5 --database cxTpBZsYdeAhbRQxS6CuaT --execute ALTER TABLE users ADD COLUMN currency ENUM('USD', 'EUR', 'GBP', 'DKK') NOT NULL DEFAULT 'USD';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 291
+}

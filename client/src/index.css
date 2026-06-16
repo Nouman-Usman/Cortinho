@@ -1,0 +1,165 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Cortinho.com — Brazilian Flag Theme
+   Primary:   Deep Green  #006400  oklch(0.38 0.14 145)
+   Yellow:    Gold        #F5C800  oklch(0.82 0.19 95)
+   Blue:      Sky Blue    #009DC4  oklch(0.62 0.12 220)
+*/
+:root {
+  --radius: 0.625rem;
+
+  /* Deep green primary */
+  --primary: oklch(0.38 0.14 145);
+  --primary-foreground: oklch(1 0 0);
+
+  /* Pure white base */
+  --background: oklch(0.99 0 0);
+  --foreground: oklch(0.10 0 0);
+
+  /* Cards */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.10 0 0);
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.10 0 0);
+
+  /* Neutral grey */
+  --secondary: oklch(0.96 0 0);
+  --secondary-foreground: oklch(0.20 0 0);
+
+  --muted: oklch(0.96 0 0);
+  --muted-foreground: oklch(0.50 0 0);
+
+  /* Golden yellow accent */
+  --accent: oklch(0.96 0.06 95);
+  --accent-foreground: oklch(0.50 0.16 95);
+
+  --destructive: oklch(0.53 0.22 25);
+  --destructive-foreground: oklch(1 0 0);
+
+  /* Borders */
+  --border: oklch(0.92 0 0);
+  --input: oklch(0.92 0 0);
+  --ring: oklch(0.38 0.14 145);
+
+  /* Charts — green, yellow, blue, dark green, sky */
+  --chart-1: oklch(0.38 0.14 145);
+  --chart-2: oklch(0.82 0.19 95);
+  --chart-3: oklch(0.62 0.12 220);
+  --chart-4: oklch(0.28 0.10 145);
+  --chart-5: oklch(0.50 0.14 220);
+
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.10 0 0);
+  --sidebar-primary: oklch(0.38 0.14 145);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.96 0 0);
+  --sidebar-accent-foreground: oklch(0.10 0 0);
+  --sidebar-border: oklch(0.92 0 0);
+  --sidebar-ring: oklch(0.38 0.14 145);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.01em;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  /* Category color badges */
+  .badge-pokemon    { @apply bg-yellow-50 text-yellow-700 border-yellow-200; }
+  .badge-soccer     { @apply bg-emerald-50 text-emerald-700 border-emerald-200; }
+  .badge-basketball { @apply bg-blue-50 text-blue-700 border-blue-200; }
+  .badge-football   { @apply bg-green-50 text-green-700 border-green-200; }
+  .badge-other      { @apply bg-purple-50 text-purple-700 border-purple-200; }
+
+  /* Scrollbar hide */
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+
+  /* Bottom nav safe area */
+  .pb-safe {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 4rem);
+  }
+}

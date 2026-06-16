@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE `psa_cert_cache` (\n  `id` int AUTO_INCREMENT NOT NULL,\n  `certNumber` varchar(32) NOT NULL,\n  `resultJson` text NOT NULL,\n  `fetchedAt` timestamp NOT NULL DEFAULT (now()),\n  CONSTRAINT `psa_cert_cache_id` PRIMARY KEY(`id`),\n  CONSTRAINT `psa_cert_cache_certNumber_unique` UNIQUE(`certNumber`)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3MktFzdZ7mCRAQ1.119b70736bc5 --database cxTpBZsYdeAhbRQxS6CuaT --execute CREATE TABLE `psa_cert_cache` (\n  `id` int AUTO_INCREMENT NOT NULL,\n  `certNumber` varchar(32) NOT NULL,\n  `resultJson` text NOT NULL,\n  `fetchedAt` timestamp NOT NULL DEFAULT (now()),\n  CONSTRAINT `psa_cert_cache_id` PRIMARY KEY(`id`),\n  CONSTRAINT `psa_cert_cache_certNumber_unique` UNIQUE(`certNumber`)\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 225
+}

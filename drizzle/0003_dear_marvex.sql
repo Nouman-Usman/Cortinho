@@ -1,0 +1,1 @@
+ALTER TABLE `cards` ADD `certNumber` varchar(64);

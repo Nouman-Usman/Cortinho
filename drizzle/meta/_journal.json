@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1772195089690,
+      "tag": "0000_bizarre_nick_fury",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1772456470373,
+      "tag": "0001_curvy_ben_parker",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1772709840205,
+      "tag": "0002_cute_hawkeye",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1772952346468,
+      "tag": "0003_dear_marvex",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1773533229478,
+      "tag": "0004_giant_aaron_stack",
+      "breakpoints": true
+    }
+  ]
+}
